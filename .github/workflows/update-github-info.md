@@ -44,9 +44,9 @@ with Mona's notes and the existing page.
 If either source cannot be fetched or its relevant details cannot be verified,
 do not make a speculative change; call `report_incomplete` with a brief reason.
 If there is no useful new information, make no changes and call `noop` with a
-brief reason. Otherwise, edit only `site/content/github-info.md` and propose
-that change with the configured `create-pull-request` safe output for Mona to
-review as a draft pull request.
+brief reason. Otherwise, edit only `site/content/github-info.md`.
+Open a draft pull request for Mona to review using the configured
+`create-pull-request` safe output.
 
 Never write directly to `main`. Do not push or create a pull request through
 Git, shell commands, APIs, or other tools; use only the configured safe output.
